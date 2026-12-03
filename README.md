@@ -39,6 +39,7 @@ Perfect for staying updated on AI trends, news, and developments across all area
 - ⭐ (Sponsored) [The Neuron](http://recommendations.page/heynews?ref_code=580a42ceb3) - Essential AI trend updates to keep you in the know
 - ⭐ (Sponsored) [The Rundown AI](https://sparklp.co/p/6080ca220f) - Get the latest AI news, understand why it matters, and learn how to apply it in your work
 - ⭐ (Sponsored) [Horizon AI](https://www.joinhorizon.ai/?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily 3-minute briefings on everything you need to know about AI and tech
+- [AI Newsroom by Classwise.io](https://classwise.io/subscribe?utm_source=github.com/csarigoz/best-ai-newsletters) - Free daily AI news with verified facts, direct sources, and concise analysis
 - [Superhuman AI](https://www.superhuman.ai/subscribe?utm_source=github.com/csarigoz/best-ai-newsletters) - Boost your productivity and career with AI insights
 - [TLDR AI](https://tldr.tech/ai?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily digest of AI, machine learning, and data science news
 - [Ben's Bites](https://www.bensbites.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily AI updates in fun, casual, and easy-to-digest format
@@ -46,6 +47,9 @@ Perfect for staying updated on AI trends, news, and developments across all area
 - [AI Breakfast](https://aibreakfast.beehiiv.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly deep dives into cutting-edge AI projects and trends (3x per week)
 - [AI Ready (fka Not A Bot)](https://www.aiready.so/?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily AI news, written by humans
 - [AI Valley](https://www.theaivalley.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily comprehensive AI updates with tools and tutorials
+- [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
+- [AI Weekly](https://aiweekly.co) - Curated AI intelligence briefing on models, funding, policy, and real-world applications (3x per week)
+- [LLMs Research](https://llmsresearch.substack.com/) - New LLM research, explained by people who build it
 
 <a name="technical"></a>
 ## 🧠 Technical & Developer Focused
@@ -58,6 +62,7 @@ For AI engineers, researchers, and technical professionals who want in-depth tec
 - [AlphaSignal](https://alphasignal.ai/?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily digest for engineers with coding tips and trending repos
 - [The Sequence](https://thesequence.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly no-BS approach to AI with practical applications
 - [Latent Space](https://latent.space/?utm_source=github.com/csarigoz/best-ai-newsletters) - Technical insights for AI engineers on model training and infrastructure (Top 10 US Tech podcast)
+- [DiamantAI](https://diamantai.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Practical AI engineering and generative AI for builders: RAG, agents, and LLM application patterns explained simply
 - [PastAGI Weekly](https://www.pastagi.com/newsletter?utm_source=github.com/csarigoz/best-ai-newsletters) - Serving-math audits, benchmark skepticism, and honest tool reviews for AI builders
 
 <a name="business-enterprise"></a>
@@ -70,6 +75,7 @@ AI insights specifically tailored for business leaders, executives, and enterpri
 - [Ahead of AI](https://magazine.sebastianraschka.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Research trends and practical developments by Sebastian Raschka, PhD
 - [AI News](https://artificialintelligence-news.com/newsletter/?utm_source=github.com/csarigoz/best-ai-newsletters) - Newsletter written partly with AI, covering industry trends
 - [The AI Optimist](https://www.theaioptimist.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Strategic AI briefings for business decision makers (weekly, action-focused)
+- [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly briefing on AI agents and enterprise automation: real deployments, funding, security disclosures, and the adoption data behind the headlines
 
 <a name="ai-tools"></a>
 ## 🧰 AI Tools & Platforms
@@ -132,6 +138,7 @@ For researchers, academics, and those interested in cutting-edge AI research.
 
 - [The Algorithmic Bridge](https://thealgorithmicbridge.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - AI from human-centric perspective with ethical contexts
 - [Last Week in AI](https://lastweekin.ai/?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly concise updates on AI research and developments
+- [LLM Watch](https://www.llmwatch.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly newsletter about the most important AI research with a focus on Large Language Models
 - [Stanford HAI Newsletter](https://hai.stanford.edu/news?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly research, policy, and education updates from Stanford
 - [The Gradient (Stanford)](https://thegradientpub.substack.com/s/the-update?utm_source=github.com/csarigoz/best-ai-newsletters) - Academic AI research with democratizing knowledge focus
 - [Edge AI and Vision Insights](https://www.edge-ai-vision.com/latest-news/newsletter/?utm_source=github.com/csarigoz/best-ai-newsletters) - Computer vision, edge AI, and embedded vision
@@ -145,6 +152,7 @@ AI newsletters for creators, writers, and content professionals.
 - [Write with AI](https://writewithai.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Teaching writers how to use AI for content creation
 - [Visually AI](https://heatherbcooper.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Generative AI-focused content covering tools, prompts, and news (weekly)
 - [AI Art Weekly](https://aiartweekly.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - AI art news, interviews, and creative resources
+- [Creative AI News](https://www.creativeainews.com?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
 
 <a name="safety-ethics"></a>
 ## 🛡 AI Safety & Ethics
