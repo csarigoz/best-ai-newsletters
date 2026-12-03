@@ -66,6 +66,7 @@ For AI engineers, researchers, and technical professionals who want in-depth tec
 - [DiamantAI](https://diamantai.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Practical AI engineering and generative AI for builders: RAG, agents, and LLM application patterns explained simply
 - [PastAGI Weekly](https://www.pastagi.com/newsletter?utm_source=github.com/csarigoz/best-ai-newsletters) - Serving-math audits, benchmark skepticism, and honest tool reviews for AI builders
 - [AI SRE Weekly](https://medium.com/@aisreweekly?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly coverage of the AI SRE category: vendor launches, funding, incident-automation research and what changed for on-call teams
+- [Self-Taught Takes](https://coryalthoff.com/selftaughttakes?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly breakdown of the biggest AI and tech news and what it means for people who build, from the author of The Self-Taught Programmer
 
 <a name="business-enterprise"></a>
 ## 🏢 Business & Enterprise
