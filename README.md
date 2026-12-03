@@ -47,6 +47,7 @@ Perfect for staying updated on AI trends, news, and developments across all area
 - [AI Ready (fka Not A Bot)](https://www.aiready.so/?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily AI news, written by humans
 - [AI Valley](https://www.theaivalley.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Daily comprehensive AI updates with tools and tutorials
 - [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
+- [AI Weekly](https://aiweekly.co) - Curated AI intelligence briefing on models, funding, policy, and real-world applications (3x per week)
 - [LLMs Research](https://llmsresearch.substack.com/) - New LLM research, explained by people who build it
 
 <a name="technical"></a>
