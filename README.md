@@ -67,6 +67,7 @@ For AI engineers, researchers, and technical professionals who want in-depth tec
 - [PastAGI Weekly](https://www.pastagi.com/newsletter?utm_source=github.com/csarigoz/best-ai-newsletters) - Serving-math audits, benchmark skepticism, and honest tool reviews for AI builders
 - [AI SRE Weekly](https://medium.com/@aisreweekly?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly coverage of the AI SRE category: vendor launches, funding, incident-automation research and what changed for on-call teams
 - [Self-Taught Takes](https://coryalthoff.com/selftaughttakes?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly breakdown of the biggest AI and tech news and what it means for people who build, from the author of The Self-Taught Programmer
+- [The AI Engineer](https://theaiengineer.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals
 
 <a name="business-enterprise"></a>
 ## 🏢 Business & Enterprise
