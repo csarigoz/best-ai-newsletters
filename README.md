@@ -170,6 +170,7 @@ Critical perspectives on AI development and deployment.
 ### **Policy & Governance**
 
 - [CSET Newsletters (Georgetown)](https://cset.georgetown.edu/newsletters/?utm_source=github.com/csarigoz/best-ai-newsletters) - AI security policy and emerging technology governance
+- [The Epistemic Core](https://leontsvasmansapiognosis.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Essays on AI governance, epistemic autonomy and human judgment
 
 ### **Critical Analysis**
 
