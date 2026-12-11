@@ -132,6 +132,7 @@ AI newsletters focused on specific industries like healthcare, finance, and more
 ### Financial Services
 
 - [Semi Vision](https://tspasemiconductor.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Semiconductor industry research crucial for AI development
+- [Agents Finance](https://agentsfinance.io/?utm_source=github.com/csarigoz/best-ai-newsletters#inicio-newsletter) - Weekly newsletter on AI agents for finance and ERP teams: practical guides, Excel templates and ready-to-copy prompts for accounting, treasury and the month-end close (English and Spanish editions)
 
 
 <a name="research-academic"></a>
