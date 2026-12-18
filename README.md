@@ -79,6 +79,7 @@ AI insights specifically tailored for business leaders, executives, and enterpri
 - [AI News](https://artificialintelligence-news.com/newsletter/?utm_source=github.com/csarigoz/best-ai-newsletters) - Newsletter written partly with AI, covering industry trends
 - [The AI Optimist](https://www.theaioptimist.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Strategic AI briefings for business decision makers (weekly, action-focused)
 - [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge?utm_source=github.com/csarigoz/best-ai-newsletters) - Weekly briefing on AI agents and enterprise automation: real deployments, funding, security disclosures, and the adoption data behind the headlines
+- [Building Creative Machines](https://www.buildingcreativemachines.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Evidence-led analysis of AI in practice by Gonçalo Perdigão, focused on what organisations can actually rely on
 
 <a name="ai-tools"></a>
 ## 🧰 AI Tools & Platforms
@@ -89,6 +90,7 @@ Discover and learn about the latest AI tools, platforms, and software.
 - [FutureTools](https://futuretools.beehiiv.com/subscribe?utm_source=github.com/csarigoz/best-ai-newsletters) - Comprehensive roundup of AI tools, news, and monetization strategies
 - [AI Tool Report](https://aitoolreport.beehiiv.com/subscribe?utm_source=github.com/csarigoz/best-ai-newsletters) - Learn to save time and earn more with AI (5-minute daily updates)
 - [AI Break](https://theaibreak.substack.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - AI tools integration into business processes
+- [AgentesHoy](https://agenteshoy.com/?utm_source=github.com/csarigoz/best-ai-newsletters) - Spanish-language daily (weekdays) with five AI agents or MCP servers for one profession, explained in plain language with sources
 
 <a name="prompts"></a>
 ## 🎯 Prompts & Prompt Engineering
