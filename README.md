@@ -51,6 +51,7 @@ Perfect for staying updated on AI trends, news, and developments across all area
 - [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
 - [AI Weekly](https://aiweekly.co) - Curated AI intelligence briefing on models, funding, policy, and real-world applications (3x per week)
 - [LLMs Research](https://llmsresearch.substack.com/) - New LLM research, explained by people who build it
+- [AI Pulse](https://aipulsetoday.com/newsletter) - Free daily AI brief with the top stories and their sources, new models and their API prices, AI security news and startup funding
 
 <a name="technical"></a>
 ## 🧠 Technical & Developer Focused
