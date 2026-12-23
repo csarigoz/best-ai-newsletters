@@ -52,6 +52,7 @@ Perfect for staying updated on AI trends, news, and developments across all area
 - [AI Weekly](https://aiweekly.co) - Curated AI intelligence briefing on models, funding, policy, and real-world applications (3x per week)
 - [LLMs Research](https://llmsresearch.substack.com/) - New LLM research, explained by people who build it
 
+- [DiMing AI Daily](https://hi.superai.sbs/daily/) - A Chinese-language daily AI briefing: model releases, price changes and tool updates, with sources and an editor's take. Free via RSS and email.
 <a name="technical"></a>
 ## 🧠 Technical & Developer Focused
 
